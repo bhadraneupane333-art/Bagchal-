@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>बाघचाल: गाउँको खेल</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<section id="load" class="screen on">
+  <div class="walk">🐐🐐🐅</div>
+  <h1>बाघचाल</h1>
+  <div class="bar"><i id="fill"></i></div>
+  <p>गाउँ तयार हुँदैछ… <span id="pct">0</span>%</p>
+</section>
+
+<section id="home" class="screen">
+  <h1>बाघचाल</h1>
+  <button class="menu" id="start">▶ Start game (कम्प्युटर बाघसँग)</button>
+  <button class="menu" id="new">✦ New game (२ जना)</button>
+  <button class="menu" id="cont">↻ Continue</button>
+</section>
+
+<section id="tap" class="screen" role="button" tabindex="0">
+  <p class="story">साँझ पर्‍यो, चौतारीमा बाघचाल बिछ्याइयो…</p>
+  <p>👆 Tap to play</p>
+</section>
+
+<section id="play" class="screen">
+  <div class="hud"><div id="msg" aria-live="polite"></div><div id="stat"></div></div>
+  <div class="stage"><div id="board"></div></div>
+  <div class="row">
+    <button id="undo">↶ Undo</button>
+    <button id="again">⟳ Feri khel</button>
+    <button id="menu">⌂ Menu</button>
+    <button id="mute">🔊</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
